@@ -34,7 +34,7 @@ markup:
 params:
   title: "Anushka Sharma"
   description: "AI Researcher | Open-Ended Evolution & AGI Safety | Evolutionary Computation"
-  favicon: "/favicon.ico"
+  favicon: "fav1.png"
 
   useBootstrapCDN: false
   mathjax: false
@@ -52,7 +52,7 @@ params:
 
   navbar:
     align: ms-auto
-    brandLogo: "/images/og-image.png"
+    brandLogo: "fav1.png"
     brandName: "Anushka Sharma"
     disableSearch: false
     stickyNavBar:
@@ -377,7 +377,7 @@ params:
           - icon: fab fa-github
             url: https://github.com/gearupsmile/google-girl-hackathon-2025
 
-      - title: AinoBot — The Bot That Reads the Room
+      - title: ApnoBot — The Bot That Reads the Room
         content: >-
           Not just a chatbot — a conversation partner that adapts.
 
