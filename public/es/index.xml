@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Es on Anushka Sharma</title>
+    <link>https://anushka-sharma.netlify.app/es/</link>
+    <description>Recent content in Es on Anushka Sharma</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 25 Jun 2022 18:35:46 +0530</lastBuildDate>
+    <atom:link href="https://anushka-sharma.netlify.app/es/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Galería de Imágenes</title>
+      <link>https://anushka-sharma.netlify.app/es/gallery/</link>
+      <pubDate>Sat, 25 Jun 2022 18:35:46 +0530</pubDate>
+      <guid>https://anushka-sharma.netlify.app/es/gallery/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

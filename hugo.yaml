@@ -1,0 +1,877 @@
+baseURL: "https://anushka-sharma.netlify.app"
+languageCode: "en-us"
+title: "Anushka Sharma"
+theme: hugo-profile
+
+defaultContentLanguage: "en"
+defaultContentLanguageInSubdir: false
+
+languages:
+  en:
+    languageName: "English"
+    weight: 1
+    contentDir: "content"
+
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
+  page:
+    - "HTML"
+    - "RSS"
+
+enableRobotsTXT: true
+
+pagination:
+  pagerSize: 3
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+params:
+  title: "Anushka Sharma"
+  description: "AI Researcher | Open-Ended Evolution & AGI Safety | Evolutionary Computation"
+  favicon: "/favicon.ico"
+
+  useBootstrapCDN: false
+  mathjax: false
+  animate: true
+
+  theme:
+    # disableThemeToggle: true
+    # defaultTheme: "light" # dark
+
+  font:
+    fontSize: 1rem
+    fontWeight: 400
+    lineHeight: 1.5
+    textAlign: left
+
+  navbar:
+    align: ms-auto
+    brandLogo: "/images/og-image.png"
+    brandName: "Anushka Sharma"
+    disableSearch: false
+    stickyNavBar:
+      enable: true
+      showOnScrollUp: true
+    enableSeparator: false
+    menus:
+      disableAbout: false
+      disableExperience: false
+      disableEducation: false
+      disableProjects: false
+      disableAchievements: false
+      disableContact: false
+
+  # Hero
+  hero:
+    enable: true
+    intro: "I'm"
+    title: "Anushka."
+    subtitle: "I didn't wait for a PhD to do real research."
+    content: >-
+      I study what happens when intelligence runs without goals —
+      and I build systems that run without internet.
+      From constraint-driven evolutionary frameworks that sustain novelty for 10,000 generations,
+      to offline edge AI navigating at 20+ FPS on a Snapdragon chip.
+      Theory. Code. Silicon. All three. At the same time.
+      Currently seeking Summer 2026 research opportunities.
+    image: /images/hero-bg.jpeg
+    bottomImage:
+      enable: true
+    button:
+      enable: true
+      name: "View Resume"
+      url: "/images/projects/cv.pdf"
+      download: true
+      newPage: true
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/gearupsmile
+        - icon: fab fa-github
+          url: https://github.com/TheEleventhForm
+        - icon: fab fa-linkedin
+          url: https://linkedin.com/in/anuzka
+        - icon: fab fa-youtube
+          url: https://youtube.com/@AnuzkaSharma
+        - icon: fab fa-medium
+          url: https://medium.com/@anushka.care
+        - icon: fab fa-x-twitter
+          url: https://x.com/anushka.care
+      customIcons:
+        - icon: /images/lesswrong.png
+          url: "https://www.lesswrong.com/users/anushka-sharma"
+
+  # About
+  about:
+    enable: true
+    title: "Who Am I?"
+    image: "/images/profile.png"
+    content: |-
+      I live at the edge of two questions most people treat as separate.
+
+      *How do you build AI that keeps discovering new things — without being told what to find?*
+      And: *How do you make it run on a chip that fits in your pocket?*
+
+      I'm working on both. I'm 21, undergraduate, and I have a first-authored paper under review at GECCO 2026 to show for it.
+
+      My research is on open-ended evolution — systems that generate genuine novelty without reward hacking, without explicit fitness functions, without anyone defining what "good" means. My engineering is on edge AI — real-time computer vision on Raspberry Pi, Jetson Nano, Snapdragon NPUs. No cloud. No compromise.
+
+      I think the most dangerous AI isn't the one that fails. It's the one that succeeds at the wrong thing.
+      My work addresses both halves of that problem.
+    skills:
+      enable: true
+      title: "What I build with:"
+      items:
+        - "Python · C++ · C · JavaScript · Verilog"
+        - "TensorFlow / TF Lite · PyTorch"
+        - "OpenCV · scikit-learn · XGBoost · SHAP"
+        - "ROS · Raspberry Pi · Jetson Nano · ESP32"
+        - "Snapdragon NPU · Pixhawk PX4 · Arduino"
+        - "Docker · Flask · Streamlit · Git/Linux"
+        - "Evolutionary Computation · Edge AI"
+        - "SLAM · Autonomous Navigation · Sensor Fusion"
+
+  # Experience
+  experience:
+    enable: true
+    title: "Where I Have Worked"
+    items:
+      - company: "SecureVision.Tech"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "ML Engineer Intern"
+            date: "June - September 2024"
+            info:
+              content: IIT Madras Incubated Startup, Remote
+            content: |
+              Real-world computer vision is brutal — low light, motion blur, faces at impossible angles. I made a production system handle all of it.
+
+              - **+15% accuracy** under adverse real-world conditions
+              - **20% lower latency** via model quantization and pipeline optimization
+              - Stack: Python 3.8, TensorFlow 2.x, OpenCV 4.x
+
+      - company: "ADM Foundation"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "Head of AI Development"
+            date: "June - October 2024"
+            info:
+              content: Youth Empowerment NGO, Remote
+            content: |
+              Led an entire AI department at a national NGO. Fifteen engineers. Zero missed deadlines.
+
+              - **15-member technical team** managed end-to-end
+              - **95% on-time delivery rate** across all active projects
+              - **25% faster turnaround** by redesigning the agile workflow from scratch
+
+      - company: "ApnaGuide"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "C++ Developer Intern"
+            date: "June - July 2024"
+            info:
+              content: Remote
+            content: |
+              Went in, found the bugs, fixed what was slowing things down, and left the codebase measurably better.
+
+              - Critical bugs resolved across **10+ production modules**
+              - High-severity issues reduced by **30%**
+              - Runtime efficiency improved by **12%** through targeted algorithmic rewrites
+              - Stack: C++14/17, STL, GDB, Valgrind, Git
+
+      - company: "Marpu Foundation"
+        companyUrl: "https://example.com"
+        jobs:
+          - name: "HR Intern"
+            date: "June - July 2024"
+            info:
+              content: Remote
+            content: |
+              Streamlined people operations and rebuilt the candidate experience end-to-end.
+
+              - Onboarding time cut from **5 days to 2 days** — 60% reduction
+              - Managed a pipeline of **100+ candidates** with structured workflows
+              - Skills: Stakeholder communication, Process design, People management
+
+  # Education
+  education:
+    enable: true
+    index: false
+    items:
+      - title: "B.Tech in Electronics and Communication Engineering"
+        school:
+          name: "Banasthali Vidyapith, Rajasthan, India"
+          url: "https://www.banasthali.org"
+        date: "2023 - 2027"
+        GPA: "8.89 out of 10.00 (3.56 out of 4.00 equivalent)"
+        content: |-
+          ECE is a rare combination: signal processing, embedded systems, and machine learning under one roof. Studying the hardware and the intelligence together — that's deliberate.
+
+          Coursework: Machine Learning, DSA, Probability & Statistics, Linear Algebra, Optimization, Signal Processing, Embedded Systems, Computer Architecture
+
+          What's happened while still in undergrad:
+            - GECCO 2026 paper under review — first-authored, two novel metrics, large effect size
+            - Top 10 at Qualcomm Edge AI Hackathon from 650+ teams nationwide
+            - Round 3 at Google Girl Hackathon 2025
+            - Round 2 at IIT Bombay E-Yantra Robotics Competition
+            - Published author at 17, international release
+        featuredLink:
+          enable: true
+          name: "Genesis: Emergence — Core Research Repo"
+          url: "https://github.com/gearupsmile/genesis-emergence"
+
+      - title: "Class XII, CBSE"
+        school:
+          name: "Dewan Public School, Meerut, Uttar Pradesh"
+          url: "https://example.org"
+        date: "2022"
+        GPA: "90% — Physics, Chemistry, Mathematics, Computer Science"
+        content: |-
+          The year I finished school was also the year I published my first book. *Artificial Intelligence: What It Means to Us* (Aegis India, 2023) — written at 17, released internationally. It was not an assignment. It was a statement.
+
+  # Achievements
+  achievements:
+    enable: true
+    title: "Proof of Work"
+    items:
+      - title: GECCO 2026 — First-Authored Paper Under Review
+        content: >-
+          Sustained Evolutionary Activity Without Fitness Functions.
+          10,000 generations. 58.3% sustained activity. Cohen's d = 1.47.
+          p < 0.01 across 12 independent runs.
+          Two new metrics introduced — because the field didn't have the vocabulary to measure what I was seeing.
+          One big idea, rigorously tested.
+        url: "https://github.com/gearupsmile/genesis-emergence"
+        image: /images/projects/gecco_header_visual.jpg
+
+      - title: Qualcomm Edge AI Hackathon 2025 — Top 10 Finalist
+        content: >-
+          650+ teams. One shot. We built a fully offline AI navigation system for the visually impaired —
+          no cloud, no internet, no compromise.
+          Youngest team in the competition. They called us "most appreciated."
+          The chip didn't know it was supposed to be limited. Neither did we.
+        image: /images/projects/visionirl.jpeg
+
+      - title: Google Girl Hackathon 2025 — Round 3 Nationally
+        content: >-
+          Advanced to Round 3 with SynthPredict — an ML model predicting RTL combinational depth at 98% accuracy.
+          RTL synthesis takes hours. SynthPredict takes milliseconds.
+          Engineers get that time back. Every design iteration.
+        image: /images/projects/synthpredict.jpeg
+
+      - title: IIT Bombay E-Yantra Robotics — Round 2
+        content: >-
+          Led a 4-member team building a live autonomous drone mapping system for disaster management.
+          SLAM, waypoint navigation, obstacle avoidance — all working together in real time.
+          When it matters most is exactly when it has to work.
+        image: /images/projects/drone-charging.jpeg
+
+      - title: Published Author at Age 17
+        content: >-
+          *Artificial Intelligence: What It Means to Us* — published internationally by Aegis India in 2023.
+          Written because I believed AI was too important to stay inside academic papers.
+          Ethics, consciousness, societal stakes — for everyone, not just researchers.
+          Written at 17. Not as a school project. As a statement.
+        url: "https://www.amazon.com/dp/B0C87ZBS7K"
+        image: /images/projects/og-image.png
+
+      - title: First Prize — Speech, Poetry & Ad-Mad
+        content: >-
+          First Prize in scriptwriting, speech, radio jockeying, and self-written poetry.
+          Building something matters. Making the world care about it matters just as much.
+          I've trained both skills — deliberately.
+
+      - title: Winner — ISRO Essay Writing Competition
+        content: >-
+          Space, AI, and systems thinking all live in the same universe. Literally.
+
+      - title: YouTube Science Communicator
+        content: >-
+          Good research deserves to be understood — not just cited.
+          Technical content on AI, evolutionary computation, and embedded systems
+          for an audience that wants depth, not just headlines.
+        url: "https://youtube.com/@AnuzkaSharma"
+        image: /images/projects/youtube_science_header.jpg
+
+  # Projects
+  projects:
+    enable: true
+    title: "What I Have Built"
+    items:
+      - title: Genesis Engine — Evolution Without Goals
+        content: >-
+          Can a system keep generating genuinely new things forever — without being told what "good" means?
+
+          I spent quite some time building one that does.
+
+          10,000 generations. No fitness function. 58.3% sustained evolutionary activity.
+          The system doesn't optimize. It doesn't maximize. It doesn't know what success looks like.
+          And yet — it keeps creating novelty.
+
+          This is a first-authored GECCO 2026 submission. Two new metrics: CARP and PNCT —
+          introduced because the field didn't have the vocabulary for what I was measuring.
+        image: /images/projects/genesis_engine_sustaned_activity_header.jpg
+        featured:
+          name: Research Repo
+          link: https://github.com/gearupsmile/genesis-emergence
+        badges:
+          - "Python"
+          - "Evolutionary Computation"
+          - "AGI Safety"
+          - "NumPy"
+          - "SciPy"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/gearupsmile/genesis-emergence
+
+      - title: VisionIRL — AI Navigation, Zero Internet
+        content: >-
+          A dead zone shouldn't mean a blind person is stranded.
+
+          VisionIRL doesn't care about your network signal. Fully offline. Zero cloud dependency.
+          Real-time object detection at 20+ FPS with under 50ms end-to-end latency — on a mobile chip.
+
+          YOLOv5s INT8 on Snapdragon NPU. TensorFlow Lite pipeline. Built it, deployed it,
+          took it to Qualcomm's national Edge AI Hackathon.
+          Top 10 from 650+ teams. Youngest team. Most appreciated.
+        image: /images/projects/visionirl.jpeg
+        featured:
+          name: Hackathon Repo
+          link: https://github.com/TheEleventhForm/VISION-IRL-Qualcomm
+        badges:
+          - "TensorFlow Lite"
+          - "YOLOv5 INT8"
+          - "Snapdragon NPU"
+          - "OpenCV"
+          - "Edge AI"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/TheEleventhForm/VISION-IRL-Qualcomm
+
+      - title: SynthPredict — 98% Accurate, Instant
+        content: >-
+          RTL synthesis takes hours. SynthPredict does it in milliseconds.
+
+          98% prediction accuracy for combinational depth estimation using an ensemble of MLP and XGBoost —
+          with full SHAP explainability so engineers understand *why*, not just *what*.
+
+          Engineers get hours back. Every design iteration.
+          Google Girl Hackathon 2025 — Round 3 nationally.
+        image: /images/projects/synthpredict.jpeg
+        featured:
+          name: View Project
+          link: https://github.com/gearupsmile/google-girl-hackathon-2025
+        badges:
+          - "XGBoost"
+          - "scikit-learn"
+          - "SHAP"
+          - "MLP"
+          - "RTL Design"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/gearupsmile/google-girl-hackathon-2025
+
+      - title: AinoBot — The Bot That Reads the Room
+        content: >-
+          Not just a chatbot — a conversation partner that adapts.
+
+          AinoBot detects your mood, switches personas, remembers context, and responds
+          like it actually understands what you're going through.
+          GPT-3.5-turbo with a sliding context window and real-time sentiment analysis.
+          Conversation that moves with you, not past you.
+        image: /images/projects/ainobot.jpg
+        badges:
+          - "Python"
+          - "Flask"
+          - "OpenAI API"
+          - "Telegram Bot API"
+          - "Prompt Engineering"
+
+      - title: AutoPage — Merged Open Source PR
+        content: >-
+          Shipped a feature to production. Used by 1,000+ developers worldwide. Still running.
+
+          Built a domain detection system for AutoPage that automatically adapts documentation style
+          for API manuals, research papers, and product specs — based on content type alone.
+          PR merged into AutoLab-SAI-SJTU. Not a proposal. Production code.
+        image: /images/projects/autopage_template_generation_visual.jpg
+        featured:
+          name: AutoPage Repo
+          link: https://github.com/AutoLab-SAI-SJTU/AutoPage
+        badges:
+          - "Python"
+          - "NLP"
+          - "Open Source"
+          - "HTML/CSS"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/AutoLab-SAI-SJTU/AutoPage
+
+  # Contact
+  contact:
+    enable: true
+    title: "Let's Talk"
+    content: >-
+      I respond to emails worth responding to.
+
+      If you're researching open-ended evolution, AGI safety, or edge intelligence — I want to talk.
+      If you think constraint-driven systems are the wrong approach to novelty — I especially want to talk.
+      If you want to work with someone who's already solving the problems you're working on — you know where to find me.
+    btnName: "Write to me"
+    btnLink: mailto:anushka.care@gmail.com
+
+  footer:
+    recentPosts:
+      path: "blogs"
+      count: 3
+      title: Recent Posts
+      enable: false
+      disableFeaturedImage: false
+    socialNetworks:
+      github: https://github.com/gearupsmile
+      linkedin: https://linkedin.com/in/anuzka
+      youtube: https://youtube.com/@AnuzkaSharma
+      twitter: https://x.com/anushka.care
+      instagram: https://instagram.com/ufoundme.ohno
+
+  listPages:
+    disableFeaturedImage: false
+
+  singlePages:
+    socialShare: true
+    readTime:
+      enable: true
+      content: "min read"
+    scrollprogress:
+      enable: true
+    tags:
+      openInNewTab: true
+
+  terms:
+    read: "Read"
+    toc: "Table Of Contents"
+    copyright: "All rights reserved"
+    emailText: "Check out this site"
+
+  datesFormat:
+    article: "Jan 2, 2006"
+    articleList: "Jan 2, 2006"
+    articleRecent: "Jan 2, 2006"
+
+  # ---------- CLAUD.AI COLOUR PALETTE (LIGHT THEME) ----------
+  customScripts: |
+    <style>
+      /* =============================================
+         CLAUDE.AI OFFICIAL COLOUR PALETTE
+         These are the exact hex values used in the
+         Claude.ai interface — drop-in replacements
+         for every Bootstrap default.
+
+         CORE SWATCHES:
+           Background .......... #F7F4EE  (warm parchment)
+           Surface / Card ...... #FFFFFF  (clean white)
+           Border .............. #E8E3DB  (warm sand line)
+           Body text ........... #1A1717  (near-black, warm)
+           Muted text .......... #6B6460  (warm mid-gray)
+           Accent / Brand ...... #D97757  (Claude's orange)
+           Accent hover ........ #B85E3F  (darker orange)
+           Accent soft bg ...... #FAF0EB  (very light tint)
+           Accent mid .......... #EABFA8  (soft salmon)
+           Warm section 1 ...... #FBF8F4  (off-white warm)
+           Warm section 2 ...... #F5EDE3  (cream)
+         ============================================= */
+
+      /* ── BOOTSTRAP CORE VARIABLE OVERRIDES ──
+         These kill the default blue across the
+         entire Bootstrap component system.        */
+      :root,
+      [data-bs-theme="light"] {
+        /* Claude brand color replaces Bootstrap blue */
+        --bs-primary:           #D97757;
+        --bs-primary-rgb:       217, 119, 87;
+        --bs-link-color:        #D97757;
+        --bs-link-color-rgb:    217, 119, 87;
+        --bs-link-hover-color:  #B85E3F;
+        --bs-body-bg:           #F7F4EE;
+        --bs-body-color:        #1A1717;
+        --bs-border-color:      #E8E3DB;
+        --bs-emphasis-color:    #1A1717;
+
+        /* Claude palette tokens */
+        --c-bg:           #F7F4EE;
+        --c-surface:      #FFFFFF;
+        --c-border:       #E8E3DB;
+        --c-text:         #1A1717;
+        --c-muted:        #6B6460;
+        --c-accent:       #D97757;
+        --c-accent-hover: #B85E3F;
+        --c-accent-soft:  #FAF0EB;
+        --c-accent-mid:   #EABFA8;
+        --c-warm-1:       #FBF8F4;
+        --c-warm-2:       #F5EDE3;
+      }
+
+      /* ── PAGE BACKGROUND ── */
+      [data-bs-theme="light"] body,
+      body.light {
+        background-color: var(--c-bg) !important;
+        color: var(--c-text) !important;
+      }
+
+      /* ── NAVBAR ── */
+      [data-bs-theme="light"] nav.navbar,
+      [data-bs-theme="light"] .navbar {
+        background-color: rgba(247, 244, 238, 0.93) !important;
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--c-border) !important;
+        box-shadow: 0 1px 12px rgba(180, 120, 90, 0.08) !important;
+      }
+
+      [data-bs-theme="light"] .navbar-brand,
+      [data-bs-theme="light"] .nav-link {
+        color: var(--c-text) !important;
+      }
+
+      [data-bs-theme="light"] .nav-link:hover,
+      [data-bs-theme="light"] .nav-link.active {
+        color: var(--c-accent) !important;
+      }
+
+      /* ── HERO ── */
+      [data-bs-theme="light"] #hero {
+        background: linear-gradient(
+          135deg,
+          var(--c-warm-1) 0%,
+          var(--c-warm-2) 55%,
+          #EDE3D6 100%
+        ) !important;
+        background-image: none !important;
+      }
+
+      [data-bs-theme="light"] #hero h1,
+      [data-bs-theme="light"] #hero .title {
+        color: var(--c-text) !important;
+      }
+
+      [data-bs-theme="light"] #hero .subtitle,
+      [data-bs-theme="light"] #hero h2 {
+        color: var(--c-accent) !important;
+      }
+
+      /* ── ALL LINKS (kills Bootstrap blue everywhere) ── */
+      [data-bs-theme="light"] a,
+      [data-bs-theme="light"] a:link,
+      [data-bs-theme="light"] a:visited {
+        color: var(--c-accent) !important;
+      }
+
+      [data-bs-theme="light"] a:hover,
+      [data-bs-theme="light"] a:active {
+        color: var(--c-accent-hover) !important;
+      }
+
+      /* ── BUTTONS — kills Bootstrap blue ── */
+      [data-bs-theme="light"] .btn-primary {
+        background-color: var(--c-accent) !important;
+        border-color: var(--c-accent) !important;
+        color: #FFFFFF !important;
+        border-radius: 8px !important;
+      }
+
+      [data-bs-theme="light"] .btn-primary:hover {
+        background-color: var(--c-accent-hover) !important;
+        border-color: var(--c-accent-hover) !important;
+        box-shadow: 0 4px 16px rgba(217, 119, 87, 0.35) !important;
+      }
+
+      [data-bs-theme="light"] .btn-outline-primary,
+      [data-bs-theme="light"] a.btn {
+        border-color: var(--c-accent) !important;
+        color: var(--c-accent) !important;
+        border-radius: 8px !important;
+        background: transparent !important;
+      }
+
+      [data-bs-theme="light"] .btn-outline-primary:hover,
+      [data-bs-theme="light"] a.btn:hover {
+        background-color: var(--c-accent) !important;
+        color: #FFFFFF !important;
+        box-shadow: 0 4px 16px rgba(217, 119, 87, 0.3) !important;
+      }
+
+      /* ── SECTION BACKGROUNDS ── */
+      [data-bs-theme="light"] section:nth-child(even),
+      [data-bs-theme="light"] #about,
+      [data-bs-theme="light"] #projects,
+      [data-bs-theme="light"] #contact {
+        background-color: var(--c-warm-1) !important;
+      }
+
+      [data-bs-theme="light"] section:nth-child(odd),
+      [data-bs-theme="light"] #experience,
+      [data-bs-theme="light"] #education,
+      [data-bs-theme="light"] #achievements {
+        background-color: var(--c-warm-2) !important;
+      }
+
+      /* ── CARDS ── */
+      [data-bs-theme="light"] .card {
+        background-color: var(--c-surface) !important;
+        border: 1px solid var(--c-border) !important;
+        border-radius: 14px !important;
+        box-shadow: 0 2px 16px rgba(180, 110, 80, 0.07) !important;
+      }
+
+      [data-bs-theme="light"] .card:hover {
+        border-color: var(--c-accent-mid) !important;
+        box-shadow: 0 8px 28px rgba(217, 119, 87, 0.14) !important;
+        transform: translateY(-4px);
+      }
+
+      /* ── SECTION HEADINGS ── */
+      [data-bs-theme="light"] h1,
+      [data-bs-theme="light"] h2,
+      [data-bs-theme="light"] h3 {
+        color: var(--c-text) !important;
+      }
+
+      /* Decorative accent underline on section titles */
+      [data-bs-theme="light"] h2::after {
+        content: "";
+        display: block;
+        width: 48px;
+        height: 3px;
+        background: var(--c-accent);
+        border-radius: 2px;
+        margin-top: 8px;
+      }
+
+      /* ── BADGES / SKILL TAGS ── */
+      [data-bs-theme="light"] .badge,
+      [data-bs-theme="light"] span.badge {
+        background-color: var(--c-accent-soft) !important;
+        color: var(--c-accent) !important;
+        border: 1px solid var(--c-accent-mid) !important;
+        font-weight: 500 !important;
+        border-radius: 6px !important;
+      }
+
+      /* ── SKILL LIST ITEMS ── */
+      [data-bs-theme="light"] #about li::marker {
+        color: var(--c-accent);
+      }
+
+      [data-bs-theme="light"] #about li {
+        color: var(--c-text);
+      }
+
+      /* ── TIMELINE / EXPERIENCE DOTS ── */
+      [data-bs-theme="light"] .timeline-dot,
+      [data-bs-theme="light"] .timeline::before {
+        background-color: var(--c-accent) !important;
+        border-color: var(--c-accent) !important;
+      }
+
+      /* ── FOOTER ── */
+      [data-bs-theme="light"] footer {
+        background-color: #EEE6DC !important;
+        border-top: 1px solid var(--c-border) !important;
+        color: var(--c-muted) !important;
+      }
+
+      /* ── INPUT / SEARCH ── */
+      [data-bs-theme="light"] input[type="search"],
+      [data-bs-theme="light"] .form-control {
+        background-color: var(--c-surface) !important;
+        border-color: var(--c-border) !important;
+        color: var(--c-text) !important;
+        border-radius: 8px !important;
+      }
+
+      [data-bs-theme="light"] input:focus,
+      [data-bs-theme="light"] .form-control:focus {
+        border-color: var(--c-accent) !important;
+        box-shadow: 0 0 0 3px rgba(217, 119, 87, 0.18) !important;
+      }
+
+      /* ── TEXT UTILITIES — kill Bootstrap blue ── */
+      [data-bs-theme="light"] .text-primary {
+        color: var(--c-accent) !important;
+      }
+
+      [data-bs-theme="light"] .bg-primary {
+        background-color: var(--c-accent) !important;
+      }
+
+      [data-bs-theme="light"] .border-primary {
+        border-color: var(--c-accent) !important;
+      }
+
+      /* =============================================
+         DARK THEME — full-page background (unchanged)
+         ============================================= */
+      [data-bs-theme="dark"] html { min-height: 100%; }
+      [data-bs-theme="dark"] body,
+      body:not([data-bs-theme="light"]) {
+        min-height: 100vh;
+        background: #0d0d0d;
+      }
+      [data-bs-theme="dark"] body::after,
+      body:not([data-bs-theme="light"])::after {
+        content: "";
+        position: fixed;
+        top: 0; left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-image: url('/images/projects/wallpaper.jpg');
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        opacity: 0.30;
+        z-index: -1;
+      }
+
+      /* =============================================
+         SHARED STYLES (both themes)
+         ============================================= */
+      #about h1,
+      #about .section-heading,
+      #about h2 {
+        font-size: 4rem !important;
+        font-weight: 900 !important;
+        letter-spacing: -2px !important;
+        line-height: 1.1 !important;
+      }
+
+      #about img.rounded-circle,
+      #about img {
+        border-radius: 16px !important;
+        object-fit: cover;
+      }
+
+      .casual-gallery {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 3rem;
+        margin-bottom: 1rem;
+        justify-content: flex-start;
+        width: 100%;
+      }
+
+      .casual-gallery-item {
+        width: calc(20% - 10px);
+        min-width: 120px;
+        aspect-ratio: 3/4;
+        overflow: hidden;
+        border-radius: 14px;
+        box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+        opacity: 0;
+        transform: translateY(40px) scale(0.96);
+        transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.3s ease;
+      }
+
+      .casual-gallery-item.revealed {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+
+      .casual-gallery-item:nth-child(1) { transition-delay: 0.0s; }
+      .casual-gallery-item:nth-child(2) { transition-delay: 0.1s; }
+      .casual-gallery-item:nth-child(3) { transition-delay: 0.2s; }
+      .casual-gallery-item:nth-child(4) { transition-delay: 0.3s; }
+      .casual-gallery-item:nth-child(5) { transition-delay: 0.4s; }
+
+      .casual-gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+        filter: brightness(0.9);
+      }
+
+      .casual-gallery-item:hover {
+        box-shadow: 0 12px 36px rgba(201, 100, 66, 0.25);
+      }
+
+      .casual-gallery-item:hover img {
+        transform: scale(1.07);
+        filter: brightness(1.05);
+      }
+
+      html { scroll-behavior: smooth; }
+
+      .card {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .reveal-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+      .reveal-on-scroll.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+
+        // --- Inject casual photo gallery into About section ---
+        var photos = [
+          '/images/profile2.jpeg',
+          '/images/profile3.jpeg',
+          '/images/profile4.jpeg',
+          '/images/profile5.jpeg',
+          '/images/profile7.jpeg',
+        ];
+
+        var aboutSection = document.querySelector('#about');
+        if (aboutSection) {
+          var gallery = document.createElement('div');
+          gallery.className = 'casual-gallery';
+
+          photos.forEach(function(src) {
+            var item = document.createElement('div');
+            item.className = 'casual-gallery-item';
+            var img = document.createElement('img');
+            img.src = src;
+            img.alt = 'Anushka Sharma';
+            img.loading = 'lazy';
+            item.appendChild(img);
+            gallery.appendChild(item);
+          });
+
+          aboutSection.appendChild(gallery);
+        }
+
+        // --- Scroll reveal using IntersectionObserver ---
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              entry.target.classList.add('visible');
+            }
+          });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.casual-gallery-item').forEach(function(el) {
+          observer.observe(el);
+        });
+
+        document.querySelectorAll('section, .card, .achievement-card').forEach(function(el) {
+          el.classList.add('reveal-on-scroll');
+          observer.observe(el);
+        });
+
+      });
+    </script>
